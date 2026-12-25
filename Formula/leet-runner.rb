@@ -1,8 +1,8 @@
 class LeetRunner < Formula
   desc "Local judge for LeetCode problems, driven from the command-line"
   homepage "https://github.com/zejj42/leet-runner"
-  url "https://github.com/zejj42/leet-runner/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "2b6c0303f4f78af77b2bc517897ce2b66afacae8e0fa99eb34b7599f42152e5b"
+  url "https://github.com/zejj42/leet-runner/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "ef403b56de069f7c60fd105ed88700b483b0ae41dba7e8cbc2b10a1915a03685"
   license "MIT"
 
   depends_on "python@3.14"
