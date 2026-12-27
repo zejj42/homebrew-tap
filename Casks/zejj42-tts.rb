@@ -8,7 +8,7 @@ cask "zejj42-tts" do
   homepage "https://github.com/zejj42/zejj42-tts-releases"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "zejj42 TTS.app"
 
