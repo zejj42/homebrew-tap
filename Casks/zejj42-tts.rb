@@ -1,6 +1,6 @@
 cask "zejj42-tts" do
-  version "1.1.2"
-  sha256 "02f531fe90db3336b56cb1f0abd2c39a85a216306fbd71ec05e1a66dec4f3026"
+  version "1.1.3"
+  sha256 "7e538f6fc05a9f881643cde99f79943935dc9f9c61cf33e1d91366802adffcd6"
 
   url "https://github.com/zejj42/zejj42-tts-releases/releases/download/v#{version}/zejj42-TTS-#{version}.dmg"
   name "zejj42 TTS"
